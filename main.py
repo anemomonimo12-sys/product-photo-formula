@@ -4,9 +4,9 @@ ENTRY = (
     "Template: Studio e-commerce photo of [PRODUCT], [ANGLE: three-quarter, eye-level], "
     "on [BACKGROUND: seamless warm white], lit by [LIGHTING: large softbox left, fill card right], "
     "shot on [LENS: 85mm, f/8], [STYLE: clean premium, true color], sharp detail, soft shadow, "
-    "centered, no props/hands/text. Example: Studio e-commerce photo of a matte sage ceramic mug, "
+    "centered, no props/hands/text. Example: Studio e-commerce photo of a matte sage stoneware mug, "
     "three-quarter eye-level, on seamless warm white, lit by large softbox left and fill card right, "
-    "shot on 85mm at f/8, clean premium true-color style, sharp glaze detail, soft shadow, centered, "
+    "shot on 85mm at f/8, clean premium true-color style, sharp matte-glaze detail, soft shadow, centered, "
     "no props, hands, or text."
 )
 
