@@ -1,12 +1,21 @@
 import os
 
-ENTRY = """Formula: Studio e-commerce photo of [PRODUCT: color+material+finish], centered, filling 80% of frame, on [BACKGROUND: seamless pure-white/pastel #___], [ANGLE: front 3/4 eye-level/45° top-down], [LENS: 85mm, f/8, sharp front-to-back], [LIGHT: softbox upper-left, reflector right, soft shadow beneath], [PROP/SCALE: none/one ___ beside], [STYLE: minimal premium marketplace, true color, legible label]. No hands, added text, watermark, distortion, glare, clutter; square crop. Swap product only; reuse rest catalog-wide.
-Example: Matte sage ceramic mug, centered, filling 80%, seamless warm-white background, front 3/4 eye-level, 85mm f/8, softbox upper-left, reflector right, soft shadow, no props, minimal premium, true color; no hands, text, glare, clutter, square crop."""
+ENTRY = (
+    "Template: Studio e-commerce photo of [PRODUCT], [ANGLE: three-quarter, eye-level], "
+    "on [BACKGROUND: seamless warm white], lit by [LIGHTING: large softbox left, fill card right], "
+    "shot on [LENS: 85mm, f/8], [STYLE: clean premium, true color], sharp detail, soft shadow, "
+    "centered, no props/hands/text. Example: Studio e-commerce photo of a matte sage ceramic mug, "
+    "three-quarter eye-level, on seamless warm white, lit by large softbox left and fill card right, "
+    "shot on 85mm at f/8, clean premium true-color style, sharp glaze detail, soft shadow, centered, "
+    "no props, hands, or text."
+)
 
-def main():
+
+def main() -> None:
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8", newline="\n") as f:
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(ENTRY)
+
 
 if __name__ == "__main__":
     main()
